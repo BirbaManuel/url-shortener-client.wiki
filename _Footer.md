@@ -1,1 +1,2 @@
-**Creat un input element to handle the url to short**
+The Goal of this application is to look like this:
+www.bitly.com
